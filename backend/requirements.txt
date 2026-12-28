@@ -1,0 +1,27 @@
+# Versions are pinned on purpose. These SDKs ship breaking changes often, and a class
+# where two students are on two different APIs is a class that stops learning.
+
+# The agent itself
+agent-framework-core==1.14.0
+agent-framework-openai==1.13.0
+python-dotenv==1.2.2
+
+# The web API the React app talks to
+fastapi==0.141.1
+uvicorn==0.52.3
+
+# Tracing plumbing used by labs 01, 03, 04 and 06
+opentelemetry-exporter-otlp-proto-http==1.44.0
+opentelemetry-instrumentation-fastapi==0.65b0
+
+# Tool SDKs that do their own OpenTelemetry wiring
+traceloop-sdk==0.62.3        # lab 02
+agentops==0.4.21             # lab 05
+langtrace-python-sdk==3.8.21 # lab 07
+importlib-metadata==8.7.0    # langtrace 3.8.21 imports this but forgets to require it
+setuptools==80.9.0           # langtrace also needs pkg_resources, which setuptools 81 and later dropped
+
+# NOTE: the Phoenix, Langfuse, Opik and MLflow servers are NOT installed here.
+# They are separate programs you start in their own terminal. Installing
+# arize-phoenix into this environment breaks it: Phoenix wants boto3 1.42 or
+# newer and langtrace-python-sdk pins boto3 1.38.0 exactly. Keep them apart.

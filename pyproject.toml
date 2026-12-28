@@ -1,0 +1,18 @@
+[project]
+name = "maf-observability-lab"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "agent-framework-core==1.14.0",
+    "agent-framework-openai==1.13.0",
+    "agentops==0.4.21",
+    "fastapi==0.141.1",
+    "importlib-metadata==8.7.0",
+    "langtrace-python-sdk==3.8.21",
+    "opentelemetry-exporter-otlp-proto-http==1.44.0",
+    "opentelemetry-instrumentation-fastapi==0.65b0",
+    "python-dotenv==1.2.2",
+    "setuptools==80.9.0",
+    "traceloop-sdk==0.62.3",
+    "uvicorn==0.52.3",
+]
